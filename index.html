@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Sober Buddy offers calm, compassionate, on-call support for your recovery journey."
+    />
+    <meta name="theme-color" content="#16201d" />
+    <title>Sober Buddy — Holistic Recovery Support</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="site-background" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Sober Buddy home">
+        <span class="brand-mark" aria-hidden="true">s</span>
+        <span>Sober Buddy</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-navigation"
+        aria-label="Open navigation menu"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-navigation" id="site-navigation" aria-label="Main navigation">
+        <a href="#mission">Mission</a>
+        <a href="#video">Video</a>
+        <a href="#creator">Creator</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="story-section section-shell" id="home" aria-label="About Sober Buddy">
+        <div class="story-card glass-card">
+          <section class="creator-block" id="creator" aria-labelledby="creator-title">
+            <div class="creator-portrait">
+              <img
+                src="matthew-alderman.png"
+                alt="Matthew Alderman"
+                width="720"
+                height="1604"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="creator-copy">
+              <p class="eyebrow">The person behind Sober Buddy</p>
+              <h2 id="creator-title">Meet the Creator</h2>
+              <p class="creator-subtitle">Matthew Alderman — Founder of Sober Buddy</p>
+              <div class="creator-bio">
+                <p>
+                  I've been in and out of recovery for 15 years. I know what it's like to be
+                  triggered or dealing with urges and feel like you have nobody to talk to.
+                </p>
+                <p>
+                  A lot of times, we just don't have a way to get from point A to point B,
+                  whether that's a meeting, Celebrate Recovery, or church, to be around the
+                  people we need to surround ourselves with.
+                </p>
+                <p>I built this app to help in those moments when people are in need.</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="story-mission" id="mission" aria-labelledby="mission-title">
+            <p class="eyebrow">Support that meets you where you are</p>
+            <h2 id="mission-title">Our Mission</h2>
+            <div class="mission-copy">
+              <p>
+                Sober Buddy meets you where you are, without judgment, with compassionate
+                support on call 24/7.
+              </p>
+              <p>
+                We bring together community, grounding tools, and gentle daily accountability
+                to support recovery of the whole person, one step at a time.
+              </p>
+            </div>
+            <div class="mission-features-spacer" aria-hidden="true"></div>
+          </section>
+
+          <div class="story-cta">
+            <p>Start with support that’s there when you need it.</p>
+            <a
+              class="google-play-badge-placeholder"
+              href="https://play.google.com/store/apps/details?id=com.mattalderman.soberbuddy"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Download Sober Buddy from Google Play"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 2.8v18.4L20 12 4 2.8Z" fill="url(#play-icon-gradient)" />
+                <defs>
+                  <linearGradient id="play-icon-gradient" x1="4" y1="2.8" x2="20" y2="21.2" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#74C69D" />
+                    <stop offset="1" stop-color="#A9E2C4" />
+                  </linearGradient>
+                </defs>
+              </svg>
+              <span class="google-play-badge-copy">
+                <span>GET IT ON</span>
+                <strong>Google Play</strong>
+              </span>
+            </a>
+          </div>
+
+          <section class="story-video" id="video" aria-labelledby="video-title">
+            <p class="eyebrow">A quick introduction</p>
+            <h2 id="video-title">See Sober Buddy in Action</h2>
+            <div class="video-frame">
+              <!-- Replace dQw4w9WgXcQ with your promo video ID. -->
+              <iframe
+                src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+                title="Sober Buddy promo video"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-shell" id="contact">
+      <div class="footer-copy">
+        <p class="footer-invitation">Questions, feedback, or want to connect?</p>
+        <!-- Update the email address here when the final contact address is ready. -->
+        <a
+          class="button footer-email-link"
+          href="mailto:contact@soberbuddyapp.com?subject=Sober%20Buddy%20Inquiry"
+        >
+          Email us <span aria-hidden="true">↗</span>
+        </a>
+        <p class="footer-copyright">© 2026 Sober Buddy. Created by Matthew Alderman.</p>
+      </div>
+    </footer>
+  </body>
+</html>
