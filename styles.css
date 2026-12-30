@@ -65,15 +65,11 @@ button {
   inset: 0;
   background-color: var(--page);
   background-image:
-    url("sober-buddy-background.png"),
     radial-gradient(ellipse at 12% 18%, rgb(166 222 239 / 48%), transparent 38%),
     radial-gradient(ellipse at 88% 70%, rgb(239 184 211 / 46%), transparent 40%),
     radial-gradient(ellipse at 52% 100%, rgb(199 185 228 / 36%), transparent 44%),
     linear-gradient(145deg, #f3f8fb 0%, #fbf7fa 58%, #f6f3fb 100%);
-  background-attachment: fixed, fixed, fixed, fixed, fixed;
-  background-position: center, 12% 18%, 88% 70%, 52% 100%, center;
-  background-repeat: no-repeat;
-  background-size: cover, cover, cover, cover, cover;
+  background-attachment: fixed;
 }
 
 .site-header {
